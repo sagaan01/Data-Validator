@@ -1,0 +1,141 @@
+[
+  {
+    "timestamp": "2025-08-26T22:46:48.473342",
+    "total_validations": 26,
+    "successful_validations": 20,
+    "failed_validations": 6,
+    "success_rate": 76.92,
+    "results": [
+      {
+        "test": "Column customer_id exists",
+        "success": true,
+        "details": "Column customer_id found"
+      },
+      {
+        "test": "Column name exists",
+        "success": true,
+        "details": "Column name found"
+      },
+      {
+        "test": "Column email exists",
+        "success": true,
+        "details": "Column email found"
+      },
+      {
+        "test": "Column age exists",
+        "success": true,
+        "details": "Column age found"
+      },
+      {
+        "test": "Column income exists",
+        "success": true,
+        "details": "Column income found"
+      },
+      {
+        "test": "Column registration_date exists",
+        "success": true,
+        "details": "Column registration_date found"
+      },
+      {
+        "test": "Column status exists",
+        "success": true,
+        "details": "Column status found"
+      },
+      {
+        "test": "Column score exists",
+        "success": true,
+        "details": "Column score found"
+      },
+      {
+        "test": "Column customer_id type check",
+        "success": true,
+        "details": "Expected int64, got int64"
+      },
+      {
+        "test": "Column name type check",
+        "success": true,
+        "details": "Expected object, got object"
+      },
+      {
+        "test": "Column age type check",
+        "success": false,
+        "details": "Expected int64, got int32"
+      },
+      {
+        "test": "Column income type check",
+        "success": true,
+        "details": "Expected object, got object"
+      },
+      {
+        "test": "Column registration_date type check",
+        "success": true,
+        "details": "Expected datetime64[ns], got datetime64[ns]"
+      },
+      {
+        "test": "Column status type check",
+        "success": true,
+        "details": "Expected object, got object"
+      },
+      {
+        "test": "Column score type check",
+        "success": true,
+        "details": "Expected float64, got float64"
+      },
+      {
+        "test": "Age range validation",
+        "success": false,
+        "details": "1 ages outside valid range (0-120)"
+      },
+      {
+        "test": "Income validation",
+        "success": false,
+        "details": "1 invalid incomes"
+      },
+      {
+        "test": "Customer ID uniqueness",
+        "success": true,
+        "details": "All customer IDs are unique"
+      },
+      {
+        "test": "Email format validation",
+        "success": false,
+        "details": "1 emails have invalid format"
+      },
+      {
+        "test": "Status value validation",
+        "success": true,
+        "details": "All status values are valid"
+      },
+      {
+        "test": "customer_id completeness",
+        "success": true,
+        "details": "No null values in customer_id"
+      },
+      {
+        "test": "name completeness",
+        "success": true,
+        "details": "No null values in name"
+      },
+      {
+        "test": "email completeness",
+        "success": true,
+        "details": "No null values in email"
+      },
+      {
+        "test": "Age mean validation",
+        "success": true,
+        "details": "Mean age 49.8 is within expected range (40-60)"
+      },
+      {
+        "test": "Score mean validation",
+        "success": false,
+        "details": "Mean score 1075.4 is outside expected range (70-80)"
+      },
+      {
+        "test": "Score outlier detection",
+        "success": false,
+        "details": "14 outliers detected in scores"
+      }
+    ]
+  }
+]

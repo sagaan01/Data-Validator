@@ -1,0 +1,66 @@
+{
+  "schemas": {
+    "customer": {
+      "customer_id": {
+        "type": "integer",
+        "options": {
+          "min": 1,
+          "max": 999999
+        }
+      },
+      "first_name": {
+        "type": "string"
+      },
+      "last_name": {
+        "type": "string"
+      },
+      "email": {
+        "type": "email"
+      },
+      "phone": {
+        "type": "phone"
+      },
+      "date_of_birth": {
+        "type": "date",
+        "options": {
+          "start_date": "1960-01-01",
+          "end_date": "2005-12-31"
+        }
+      },
+      "income": {
+        "type": "float",
+        "options": {
+          "min": 20000,
+          "max": 200000
+        }
+      },
+      "credit_score": {
+        "type": "integer",
+        "options": {
+          "min": 300,
+          "max": 850
+        }
+      },
+      "status": {
+        "type": "string",
+        "options": {
+          "choices": [
+            "active",
+            "inactive",
+            "suspended"
+          ]
+        }
+      },
+      "registration_date": {
+        "type": "date",
+        "options": {
+          "start_date": "2020-01-01",
+          "end_date": "2023-12-31"
+        }
+      }
+    }
+  },
+  "generated_data_summary": {
+    "customer": 5000
+  }
+}
